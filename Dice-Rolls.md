@@ -7,7 +7,6 @@ To make "stuff" happen you'll need to make Dice Rolls. In the system Dice Rolls 
 The different rolls that have been implemented so far are listed below with links to more information:
 
 **Normal Unopposed Rolls**
-
 * [Characteristic Roll - unoppopsed](https://github.com/cragstone/aov/wiki/Characteristic-Rolls-(Unopposed))
 * [Skill Roll - unopposed](https://github.com/cragstone/aov/wiki/Skill-Roll-(Unopposed))
 * [Passion Roll - unopposed](https://github.com/cragstone/aov/wiki/Passion-Roll-(unnopposed))
