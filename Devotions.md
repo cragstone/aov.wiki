@@ -22,4 +22,4 @@ Devotions show a character's dedication to a god (they aren't used on NPCs, Ship
 
 Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
 
-<img width="618" height="518" alt="image" src="https://github.com/user-attachments/assets/76741931-00e2-4873-87cd-0e29ce92afa5" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/76741931-00e2-4873-87cd-0e29ce92afa5" />
