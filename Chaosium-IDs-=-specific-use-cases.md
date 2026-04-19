@@ -2,7 +2,7 @@ The Age of Vikings game system in Foundry uses [Chaosium IDs](https://github.com
 
 Most of the time you are free to name them what you want but there are some cases where it you should use the specific IDs. In these cases the IDs are part of the predefined IDs in the Chaosium ID Drop Down list so you just need to select them rather than type the ID. (e.g. select "Dodge" for the Dodge skill). The specific CIDs are used as part of the system functionality such as to allow Dodge rolls in combat, apply Move Quietly penalties from armour, identify the correct tables in character creation etc.
 
-![Uploading image.png…]()
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/45040d94-1069-4011-9229-5abf1bb91dfc" />
 
 * Dodge Skill = 'i.skill.dodge'
 * [Move Quietly Skill](https://github.com/Genii-Locorum/aov/wiki/Move-Quietly-Penalties-for-Armour) = 'i.skill.move-quietly'
