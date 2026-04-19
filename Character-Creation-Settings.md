@@ -8,7 +8,7 @@
 
 * Add Thralls - when using the [Character Creation](https://github.com/cragstone/aov/wiki/Character-Creation) Automation then, if this setting is ticked, each farm will start with 1D3 thralls. For game where you don't want to use Thralls then untick this option.
 
-* Child Death - when ticked Family Survival Rolls are made. When unticked this option is skipped during [Victory Sacrifice] Phase (https://github.com/cragstone/aov/wiki/Victory-Sacrifice) and some childbirth results are changed to no child is born.
+* Child Death - when ticked Family Survival Rolls are made. When unticked this option is skipped during [Victory Sacrifice Phase](https://github.com/cragstone/aov/wiki/Victory-Sacrifice) and some childbirth results are changed to no child is born.
 
 * Show Dice Rolls - Sometimes during [Character Creation](https://github.com/cragstone/aov/wiki/Character-Creation), [Victory Sacrifice](https://github.com/cragstone/aov/wiki/Victory-Sacrifice) and some other automation a lot of dice get rolled which can flood the screen. When unticked you will not see the Dice Rolls if you are using the Dice-So-Nice module
 
