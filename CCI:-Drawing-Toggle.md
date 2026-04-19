@@ -3,7 +3,7 @@ This option allows you to Show/Hide a drawing on a Scene and associated journals
 * **Name**: Give the behaviour a name
 * **Disabled**: Tick this box to disable the behaviour, leave it unticked if you want to be able to trigger the action
 * **Mouse Button**: Select which mouse button (left, right or both) will trigger the action
-* **Action**: Select whether you want to Show the tile, Hide the tile, or Toggle between the two states.
+* **Action**: Select whether you want to **Show** the tile, **Hide** the tile, or **Toggle** between the two states.
 * **Select Drawing**: Enter the UUID of the drawing or drag it here
 * **Select Journal Entries**: If you want to alter the permissions of a journal when triggering the action enter the Journal UUID or drag the journal here.
 * **Permission for Journal Entries**: Select the permission levels you want to give all players when a show action is triggered. It may be you want to make players Observers so they can see but not edit the journal.
