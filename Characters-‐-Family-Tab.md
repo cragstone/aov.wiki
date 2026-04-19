@@ -11,6 +11,7 @@ There are three section to the Family Tab
     iv. If the character sheet is unlocked, you will see a trashcan - double click this to delete the family member.
 
 2. Thralls 
+
     i. You can't add Thralls to the character sheet - they needed to be added to farms which are then added to the character sheet.
 
     ii. Click on the Thrall name to open the Item sheet to make any edits
@@ -20,6 +21,7 @@ There are three section to the Family Tab
     iv. If the character sheet is unlocked, you will see a trashcan - double click this to delete the hit location.
 
 3. Farms 
+
     i. You can drag a Farm Actor on to the character sheet to show it is owned by the character.
 
     ii. Any thralls attached to the farm are now shown on the character sheet in the Thralls section above
