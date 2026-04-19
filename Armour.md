@@ -30,6 +30,6 @@ Armour is used to add armour points to hit locations on Characters (it isn't use
 
 5. A GM can add additional notes on the "GM Tab" - this is only visible to GMs
 
-6. Don't forget to add a [Chaosium ID](https://github.com/Genii-Locorum/aov/wiki/Chaosium-IDs)
+6. Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
 
 <img width="900" height="785" alt="image" src="https://github.com/user-attachments/assets/3fe9b319-7c99-44c5-a527-25642510ffd4" />
