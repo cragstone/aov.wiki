@@ -41,8 +41,8 @@ ENC Penalties are automatically applied to the rolls where Current ENC exceeds m
 
 
 
-|Type | Click | ALT + Click | CTRL + Click |
-|-- | -- | -- | --|
+|Type|Click|ALT + Click|CTRL + Click|
+|:---|:---|:---|:---|
 |**Characteristic**| Unopposed | Resistance v Actor | Resistance v Fixed Target* |
 |**Skill/Passion** | Unopposed | Opposed | Augmented |
 |**Combat Roll** | Combat Roll | n/a | n/a |
