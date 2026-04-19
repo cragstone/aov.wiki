@@ -38,4 +38,4 @@ The Magic Tab has four sections to it
 
     vi. Delete the Spell by double clicking the trashcan
 
-<img width="989" height="832" alt="image" src="https://github.com/user-attachments/assets/f4a17274-cc44-4895-9aa6-b4eb28de3f50" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f4a17274-cc44-4895-9aa6-b4eb28de3f50" />
