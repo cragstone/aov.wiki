@@ -20,6 +20,6 @@ To start with though you need to create a Character
 1. Go to the Actors Directory
 2. Click on Create item
 
-i. Give the Character a name
+    i. Give the Character a name
 
-ii. Select the type "Character"
+    ii. Select the type "Character"
