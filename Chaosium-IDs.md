@@ -9,11 +9,11 @@ For example - you creating a Weapon you choose from a list of weapon skills - th
 ## Finding the CID
 A small fingerprint icon with "CID" appears at the top of the relevant document sheet. If the icon is white then a CID has been created, if it's red then you need to create one. If the icon is "orange" then the game has auto-created the CID but you may wish to review and update it. See [CID Settings](https://github.com/cragstone/aov/wiki/Chaosium-ID-Settings) to find out how to activate this auto-create option.
 
-<img height="73" alt="image" src="https://github.com/user-attachments/assets/c7a9699e-3640-4e24-aade-7c23305c8483" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/c7a9699e-3640-4e24-aade-7c23305c8483" />
 
 To create or edit a CID click on the fingerprint icon.
 
-<img width="690" alt="image" src="https://github.com/user-attachments/assets/b51f21fa-71af-4174-b947-26abdb1c3aa5" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/b51f21fa-71af-4174-b947-26abdb1c3aa5" />
 
 The top section shows the three elements of the CID System ID: a three part string e.g. 'i.skill.shield-medium-round' Language: e.g. 'English' or 'French' Priority: a number, higher numbers take precedence over lower numbers
 
@@ -21,7 +21,7 @@ The System ID consists of three parts separated by full stops (.) - letters to s
 
 In some circumstances (where the keywords have been predefined in the language pack) you will have a drop down menu to the left of the wand icon which will let you select the pre-defined CID (you can always select the 'Custom System ID' option to manually enter the keyword)
 
-<img  height="283" alt="image" src="https://github.com/user-attachments/assets/3aa56dfd-f4d5-4329-8166-d5d51d53e041" />
+<img  width="600" alt="image" src="https://github.com/user-attachments/assets/3aa56dfd-f4d5-4329-8166-d5d51d53e041" />
 
 The info section below will warn you if there are multiple documents in the world or the compendia with the same CID and language (and will list them).
 
