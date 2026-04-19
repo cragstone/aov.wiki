@@ -17,6 +17,7 @@ The Combat Tab has three sections to it
     vii. If the character sheet is in development mode the grid will be replaced with a list of the hit locations, including the general location - you can delete the hit locations by double clicking the trashcan.
 
 2. The Wounds Section 
+
     i. To add a wound click on the "+" icon on the header bar. This creates the wound and opens the Wound sheet
 
     ii. Enter the damage taken.
