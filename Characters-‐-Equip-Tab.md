@@ -17,6 +17,7 @@ The Equip(ment)Tab has two sections to it
     vi. If the character sheet is unlocked, you will see a trashcan - double click this to delete the equipment.
 
 2. Armour 
+
     i. To add Armour drag it from the Items Directory or a Compendium.
 
     ii. Click on the Armour name to open the Item sheet to make any edits
