@@ -11,6 +11,7 @@ The Beliefs Tab has two sections to it
     iv. If the character sheet is unlocked, you will see a trashcan - double click this to delete the hit location.
 
 2. Passions 
+
     i. To add a Passion drag it from the Items Directory or a Compendium.
 
     ii. Click on the Passion name to open the Item sheet to make any edits
