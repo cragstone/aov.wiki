@@ -13,3 +13,5 @@ There are a number of configurable game settings for Age of Vikings.
 * [Display Options](https://github.com/cragstone/aov/wiki/Display-Options)
 
 * [Chaosium ID Settings](https://github.com/cragstone/aov/wiki/Chaosium-ID-Settings)
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/9dd390ba-a5ab-454e-b6eb-3ae181ddc8c8" />
