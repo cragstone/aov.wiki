@@ -40,7 +40,7 @@ ENC Penalties are automatically applied to the rolls where Current ENC exceeds m
 **SHORT CUTS**
 <html>
 <body>
-<!--StartFragment-->
+<!--StartFragment--><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(31, 35, 40); font-family: &quot;Mona Sans VF&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="box-sizing: border-box; font-weight: 600;">S</strong></p>
 Type | Click | ALT + Click | CTRL + Click
 -- | -- | -- | --
 Characteristic | Unopposed | Resistance v Actor | Resistance v Fixed Target*
@@ -48,17 +48,7 @@ Skill/Passion | Unopposed | Opposed | Augmented
 Combat Roll | Combat Roll | n/a | n/a
 Weapon Damage | Weapon Damage Roll | n/a | n/a
 
-<html>
-<body>
-<!--StartFragment-->
-Type | Click | ALT + Click | CTRL + Click
--- | -- | -- | --
-Characteristic | Unopposed | Resistance v Actor | Resistance v Fixed Target*
-Skill/Passion | Unopposed | Opposed | Augmented
-Combat Roll | Combat Roll | n/a | n/a
-Weapon Damage | Weapon Damage Roll | n/a | n/a
-
-<!--EndFragment-->
+<p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px !important; color: rgb(31, 35, 40); font-family: &quot;Mona Sans VF&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">H</p><!--EndFragment-->
 </body>
 </html>
 
