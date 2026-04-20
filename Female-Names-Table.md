@@ -1,6 +1,6 @@
 This is part of the Character Creation Phase
 
-The CID used should be rt..female-names
+The CID used should be **rt..female-names**
 
 The title of each text item in the table should be the name and the description hold the meaning (e.g. Æsa, Goddess)
 
