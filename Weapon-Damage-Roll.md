@@ -20,10 +20,11 @@ The result of the Dice Roll will appear in the chat log
 
 Clicking on the Result level (e.g. 'Fail: 49' in the screenshot) will expand the results to show some extra information
 
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/98b1b842-86db-4e43-87a9-82382ff86d2f" />
 
 Please note that if you had two parties to the combat roll then you will have an additional button on the damage card
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/98b1b842-86db-4e43-87a9-82382ff86d2f" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/74e3d101-266a-46b2-9a83-c13b37a298f3" />
 
 This button will let you roll the hit location on the target (it is up to the player/GM to decide if a hit location roll is relevant). Click the button, a D20 is rolled and the relevant hit location and dice roll is added to the chat card.
 
