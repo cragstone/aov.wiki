@@ -6,7 +6,7 @@ This will open up a dialog box asking you to enter the
 
 * Bonus (enter a penalty as a negative value) - the default is zero
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/51f08851-4cf8-4940-bf11-ad7be82670fe" />
+<img width="441" alt="image" src="https://github.com/user-attachments/assets/51f08851-4cf8-4940-bf11-ad7be82670fe" />
 
 You can skip the dialog box by holding SHIFT when you click the Passion score (the default values will be used)
 
