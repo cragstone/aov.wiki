@@ -79,7 +79,7 @@
 * [Tables - Family Member](https://github.com/cragstone/aov/wiki/Family-Member-Table)
 * [Tables - Farm Type](https://github.com/cragstone/aov/wiki/Farm-Type-Table)
 * [Tables - Female Names](https://github.com/cragstone/aov/wiki/Female-Names-Table)
-* [Tables - Fumbles](https://github.com/Gcragstone/aov/wiki/Fumbles-Table)
+* [Tables - Fumbles](https://github.com/cragstone/aov/wiki/Fumbles-Table)
 * [Tables - Male Names](https://github.com/cragstone/aov/wiki/Male-Names-Table)
 * [Tables - Marital Status](https://github.com/cragstone/aov/wiki/Marital-Status-Table)
 * [Tables - Nicknames](https://github.com/cragstone/aov/wiki/Nicknames-Table)
