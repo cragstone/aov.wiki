@@ -1,6 +1,6 @@
 This is part of the Character Creation Phase
 
-The CID used should be rt..farm-activity
+The CID used should be **rt..farm-activity**
 
 Add pre-defined [Farms](https://github.com/cragstone/aov/wiki/Farms) actors to the roll table
 
