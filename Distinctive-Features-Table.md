@@ -1,6 +1,6 @@
 This is part of the Character Creation
 
-The CID used should be rt..distinctive-features
+The CID used should be **rt..distinctive-features**
 
 The title of each text item in the table should be the description of the features
 
