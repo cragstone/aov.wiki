@@ -26,7 +26,7 @@ A GM can add additional notes on the "GM Tab" - this is only visible to GMs
 
 Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/c9b9bef5-e30e-4c13-b319-c18c98e45908" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6a372105-e98e-4733-af0b-6218e9d840d8" />
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/9a41e1ad-e473-4c4e-9438-abd30fea8d92" />
 
