@@ -23,7 +23,7 @@ Hit Locations are used on characters and NPCs - you don't have them on Ships or 
     vi. If the hit location is on an NPC then you can also enter the Armour Points and Damage (taken)
 
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/4087411f-d83c-4d3c-8502-1084ffafdfa6" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/4087411f-d83c-4d3c-8502-1084ffafdfa6" />
 
 
 4. You can enter a description of the Hit Location or add other notes on the "Description" tab
