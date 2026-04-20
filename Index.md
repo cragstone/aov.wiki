@@ -75,7 +75,7 @@
 * [Status Rolls](https://github.com/cragstone/aov/wiki/Status-and-Reputation-Rolls)
 * [Tables - Blessings](https://github.com/cragstone/aov/wiki/Blessing-Table)
 * [Tables - Distinctive Features](https://github.com/cragstone/aov/wiki/Distinctive-Features-Table)
-* [Tables - Family Event](https://github.com/cragstone/aov/wiki/Distinctive-Features-Table)
+* [Tables - Family Event](https://github.com/cragstone/aov/wiki/Family-Event-Table)
 * [Tables - Family Member](https://github.com/cragstone/aov/wiki/Family-Member-Table)
 * [Tables - Farm Type](https://github.com/cragstone/aov/wiki/Farm-Type-Table)
 * [Tables - Female Names](https://github.com/Gcragstone/aov/wiki/Female-Names-Table)
