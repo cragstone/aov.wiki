@@ -1,6 +1,6 @@
 This is part of the Family Event table, within the Victory Sacrifice Phase
 
-The CID used should be rt..blessing
+The CID used should be **rt..blessing**
 
 The title of each text item in the table should be the name of the blessing
 
