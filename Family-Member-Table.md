@@ -1,6 +1,6 @@
 This is part of the Family Event table, within the Victory Sacrifice Phase
 
-The CID used should be rt..family-member
+The CID used should be **rt..family-member**
 
 The title of each text item in the table should be the relationship of the family member (e.g. Father, Paternal Uncle)
 
