@@ -1,6 +1,6 @@
 This is part of the Family Event roll, under the Victory Sacrifice Phase
 
-The CID used should be rt..family-event
+The CID used should be **rt..family-event**
 
 The title of each text item in the table should be the description of the features, or where a follow roll is required then the new table should be added
 
