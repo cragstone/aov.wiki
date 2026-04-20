@@ -22,7 +22,7 @@ To create a Party:
 
     vi. If you have permission, you can open the character sheet by clicking on the character image
 
-    vii. Depending on the game settings, players will either see the value of HP and MP or just the bar. GMs can always see the values. See [Display Options](https://github.com/Genii-Locorum/aov/wiki/Display-Options) for more information.
+    vii. Depending on the game settings, players will either see the value of HP and MP or just the bar. GMs can always see the values. See [Display Options](https://github.com/cragstone/aov/wiki/Display-Options) for more information.
 
     viii. Players get observer permissions for the sheet by default
 
