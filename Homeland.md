@@ -30,5 +30,6 @@ Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosi
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/9a41e1ad-e473-4c4e-9438-abd30fea8d92" />
 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/1916bb27-7c4c-4f72-9651-e6f86d02eac4" />
 
 
