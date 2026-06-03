@@ -20,7 +20,9 @@ Hit Locations are used on characters and NPCs - you don't have them on Ships or 
 
     v. Enter the grid position for the hit location - this is only has an effect on character sheets. The character sheet has a hit location grid made of three columns and four rows numbered 1-12, where 1 is the top left, 3 is the top right, 10 is the bottom left and 12 the bottom right. The hit location will appear in the relevant part of the grid
 
-    vi. If the hit location is on an NPC then you can also enter the Armour Points and Damage (taken)
+    vi. If the hit location is on a Character then you can add a modifer to the Armour Points 
+
+    vii. If the hit location is on an NPC then you can also enter the Armour Points and Damage (taken)
 
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/4087411f-d83c-4d3c-8502-1084ffafdfa6" />
