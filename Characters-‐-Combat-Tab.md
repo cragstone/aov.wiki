@@ -38,7 +38,7 @@ The Combat Tab has three sections to it
 
     iii. The weapon score is calculated by the system as the greater of the relevant weapon skill or the appropriate weapon category adjusted score
 
-    iv. The weapon damage is displayed, with a tool tip showing the type of damage
+    iv. The weapon damage is displayed, with a tool tip showing the type of damage.  An asterisk after the weapon damage indicates the weapon does special damage - see the weapon description for details.  Special damage is not automatically applied.  You'll need to edit the weapon sheet to turn this indicator on/off.
 
     v. The current ENC(umbrance) is shown - if the item is packed or stored this will be zero.
 
