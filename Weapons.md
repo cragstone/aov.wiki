@@ -24,15 +24,19 @@ Weapons have a lot of information on them - and are available on NPCs and Charac
 
     vii. Select the damage type
 
-    viii. Enter the encumbrance of the weapon
+    viii. If the weapon does special damage, tick the box.  This will then display an asterisk on the Actor sheet.  Special damage is not applied automatically, it's just a pointer towards the Weapon description/NPC notes so the player/GM knows to make adjustments etc.
 
-    ix. Enter the length of the weapon, or range if it is a thrown or missile weapon
+    ix. Enter the encumbrance of the weapon
 
-    x. Enter the cost of the weapon in ells
+    x. Enter the length of the weapon, or range if it is a thrown or missile weapon
 
-    xi. If the weapon is on a Character or NPC you can enter the current and maximum Hit Points. If the weapon isn't on a character you only enter the Max HP
+    xi. Enter the cost of the weapon in ells
 
-    xii. If the weapon is on a character you can also select the "Equipped" status. If this is set to "Carried" the Encumbrance is added. Packed and Stored weapons doesn't add to Encumbrance.
+    xii. If the weapon is on a Character or NPC you can enter the current and maximum Hit Points. If the weapon isn't on a character you only enter the Max HP
+
+    xiii.  Common weapons (where this box is ticked) can be added during character creation, uncommon weapons can't be added.
+
+    xiv. If the weapon is on a character you can also select the "Equipped" status. If this is set to "Carried" the Encumbrance is added. Packed and Stored weapons doesn't add to Encumbrance.
 
 4. You can enter a description of the weapon or add other notes on the "Description" tab
 
@@ -40,4 +44,5 @@ Weapons have a lot of information on them - and are available on NPCs and Charac
 
 6. Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/c0458aa9-86f0-4da0-8051-2046ec43e476" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/62fd8744-9884-49f7-991e-b1592d0734d3" />
+
