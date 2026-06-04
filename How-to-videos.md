@@ -1,0 +1,5 @@
+There are a few videos covering some aspects of Age of Vikings - these will be added to if there is the demand
+
+**Characters**
+* [A tour of the character sheet](https://youtu.be/u3Iw6d1criA)
+* [Character Creation](https://youtu.be/4WiwFc4DVgE)
