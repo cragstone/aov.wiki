@@ -12,7 +12,6 @@ Enter the following data:
 * **Show Players**: If the Journal Entry page is an image and you tick this - the image will be shown to all players
 * **Select Tile**: Enter the UUID or drop the tile here and then press the **Add Document** button to the right where you want check that a tile is Visible before opening the document.
 
-The example below opens a Journal Entry Page with UUID "JournalEntry.BT0d5nkRkzKmFcO9.JournalEntryPage.941e8Esz2BVcGDJN", but once validated the Journal Page title "T (L)" is shown instead of the UUID.
-
+The example below opens a Journal Entry Page called "The Kraken" which is a image.  When it is triggered the image is also shown to all the players.
 <img width="475" height="891" alt="image" src="https://github.com/user-attachments/assets/8c380720-386b-4443-ba1c-6c23c5d8dacd" />
 
