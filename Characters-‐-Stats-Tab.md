@@ -28,12 +28,4 @@ There are two sections to the Character Stats Tab
 
 [Victory Sacrifice](https://github.com/cragstone/aov/wiki/Victory-Sacrifice)
 
-3. The Active Effects 
-
-    i. You will see a list of Active Effects potentially impacting the character, including the item that is the source of the effect, the Effect itself and the amount of the effect.
-
-    ii. If the Active icon is light grey rather than black then the effect is not currently Active
-
-    iii. To view or delete active effects you will need to adjust the actual source item shown in the list.
-
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/584b5b10-7927-48d6-acd7-e1caef3d5ac1" />
