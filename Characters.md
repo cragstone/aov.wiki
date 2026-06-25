@@ -10,6 +10,7 @@ Characters have a lot of information going in to them so we will break these ins
 * [Characters - Equip Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Equip-Tab)
 * [Characters - Family Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Family-Tab)
 * Characters - Notes Tab - you can add any relevant notes on this tab
+* [Characters - Effects Tab](Characters-‐-Effects-Tab)
 * [Characters - Stats Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Stats-Tab)
 * Characters - GM Tab - only available to GMs for secret notes
 
