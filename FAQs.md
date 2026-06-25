@@ -1,6 +1,5 @@
 **How do I delete things from a character sheet**
-Make sure the character sheet is unlocked (use the padlock icon at the top right of the sheet).
-Double click the relevant trashcan icon to delete the appropriate item (skill, hit location etc).
+For most items on the character sheet clicking on the name will open the sheet.  If you hold CTRL + click on the name you can delete the item.  The tooltip from the Item name on the character sheet will show the options.
 
 **How do I make dice rolls**
 You can find more details about how to make [Dice Rolls here](https://github.com/cragstone/aov/wiki/Dice-Rolls)
