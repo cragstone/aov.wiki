@@ -22,6 +22,7 @@
 * [Characters - Basic Info](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Basic-Info)
 * [Characters - Beliefs Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Beliefs-Tab)
 * [Characters - Combat Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Combat-Tab)
+* [Characters - Effects Tab](Characters-‐-Effects-Tab)
 * [Characters - Equip Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Equip-Tab)
 * [Characters - Family Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Family-Tab)
 * [Characters - History Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-History-Tab)
