@@ -31,6 +31,7 @@
 * [Characters - Small Character Sheet](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Small-Character-Sheet)
 * [Characters - Stats Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Stats-Tab)
 * [Combat Roll](https://github.com/cragstone/aov/wiki/Combat-Rolls)
+* [Combat Settings](Combat-Settings)
 * [Combat Tracker](https://github.com/cragstone/aov/wiki/Combat-Tracker)
 * [Development Phase](https://github.com/cragstone/aov/wiki/Development-Phase)
 * [Devotions](https://github.com/cragstone/aov/wiki/Devotions)
