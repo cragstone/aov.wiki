@@ -4,7 +4,9 @@ To start a combat roll click on the relevant weapon % on the Combat Tab for char
 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/be5049f1-6f71-4360-83d6-07343038d526" />
 
-You will the get a dialogue box asking for any modifier to the roll.  As of version 14.1 you will also be asked to select a Combat Action.  The list of Actions will depend on whether you are attacking or defending and the weapons involved. 
+
+You will the get a dialogue box asking for any modifier to the roll.  As of version 14.1 you will also be asked to select a [Combat Action](Combat-Actions).  The list of Actions will depend on whether you are attacking or defending and the weapons involved. 
+
 
 <img width="394" height="244" alt="image" src="https://github.com/user-attachments/assets/59c90f80-0968-4124-aff2-f96f1c7e1d55" />
 
