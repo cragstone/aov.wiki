@@ -1,4 +1,4 @@
-Combat Actions are selected in the combat roll dialog box.  They are split in to two groups - Attack and Defence.  The first participant in a combat roll is the Attacker and so sees the first list.  The second participant is the defender and therefore sees the second list.
+Combat Actions are selected in the [combat roll](Combat-Rolls) dialog box.  They are split in to two groups - Attack and Defence.  The first participant in a combat roll is the Attacker and so sees the first list.  The second participant is the defender and therefore sees the second list.
 
 **Attacker Combat Actions**
 * Attack - a normal attack.  This is he default option.
