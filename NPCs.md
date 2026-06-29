@@ -46,13 +46,15 @@ The NPC Sheet is simpler than the Character Sheet but more complex that the Ship
 
 11. Equipment can be added, viewed and deleted in the same way as skills (see above). You can expand and collapse this section using the down and up chevron icons on the title bar of this section. If you can't see this section/title at all it's because the NPC has no equipment and the sheet is locked.
 
-12. You can enter additional details in the Notes section (click on the scroll icon at the top of the NPC sheet to open/close this section_
+12. Active Effects are now listed beneath equipment if there are any on the NPC.  They are set out in a very similar fashion to the [Character Effects Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Effects-Tab).  Clicking on the "+" icon will add a new Direct Effect to the NPC, click on the new item in the bottom part of the list to open it and ammend it.  Hold CTRL & click the direct effect to delete it,
 
-13. The NPC Base Stats tab allows you to enter the Dice Rolls and Averages for the stats. When creating an NPC token on a scene these vlaues/formulae can be used to generate the NPCs stats - see [NPC Token Creation](https://github.com/cragstone/aov/wiki/NPC-Token-Creation)
+13. You can enter additional details in the Notes section (click on the scroll icon at the top of the NPC sheet to open/close this section_
 
-14. Underneath the Base Stats are some options. Tick these if the NPC/Creature can activate these options = e.g. Tick "Berserker" to signify that the NPC can go beserk. This doesn't mean the NPC is beserk, just that they have the option to. To trigger the Beserk rage toggle the relevant icon on, under "Name" on the top part of the NPC sheet. The "beserker" icon will only be visible if the Beserker option is ticked.
+14. The NPC Base Stats tab allows you to enter the Dice Rolls and Averages for the stats. When creating an NPC token on a scene these vlaues/formulae can be used to generate the NPCs stats - see [NPC Token Creation](https://github.com/cragstone/aov/wiki/NPC-Token-Creation)
 
-15. Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
+15. Underneath the Base Stats are some options. Tick these if the NPC/Creature can activate these options = e.g. Tick "Berserker" to signify that the NPC can go beserk. This doesn't mean the NPC is beserk, just that they have the option to. To trigger the Beserk rage toggle the relevant icon on, under "Name" on the top part of the NPC sheet. The "beserker" icon will only be visible if the Beserker option is ticked. 
+
+16. Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
 
 <img width="498" alt="image" src="https://github.com/user-attachments/assets/4811a544-8c9e-49f4-8291-a6e31f8d4431" />
 
