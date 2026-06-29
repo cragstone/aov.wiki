@@ -31,6 +31,7 @@
 * [Characters - Skills Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Skills-Tab)
 * [Characters - Small Character Sheet](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Small-Character-Sheet)
 * [Characters - Stats Tab](https://github.com/cragstone/aov/wiki/Characters-%E2%80%90-Stats-Tab)
+* [Combat Actions](Combat-Actions)
 * [Combat Roll](https://github.com/cragstone/aov/wiki/Combat-Rolls)
 * [Combat Settings](Combat-Settings)
 * [Combat Tracker](https://github.com/cragstone/aov/wiki/Combat-Tracker)
