@@ -16,8 +16,17 @@ If you want to delete an Active Effect, hold the CTRL key and click on the Direc
 
 If you do add customised effects only add/subtract options are actually implemented.
 
-CIDs - if you manually enter the an Attribute key in the format "system.cidFlagItems." followed by the CID and ".system.effects" you can change the skills, passions etc scores with an Active Effect - there are twoexamples below
+**Skill/Passion Bonuses**
+CIDs - if you manually enter the an Attribute key in the format "system.cidFlagItems." followed by the CID and ".system.effects" you can change the skills, passions etc scores with an Active Effect - there are two examples below
 
 system.cidFlagItems.i.skill.jump.system.effects
 
 system.cidFlagItems.i.passion.honor.system.effects
+
+**Skill/Passion Critical Chances**
+Instead of using ".effects" in the key you can use ".critMult".  Select the multiplier option and enter a number.  This will mutliply the chance of a critical success.  E.g. 2 doubles the chance.  The increase is capped at 10% critical chance.  THis change is shown in the extended info in the roll chat card under "Critical Success".  The number shown is the % chance vs the target score.  E.g It will normally be 5% irrespective of the skill score as the critical chance is 5% of the skill score.  Doubling the Success chance with show the value as 10%.
+
+For example a skill with 80% chance of success has a critical chance of 4% (80% * 5%) but with the above "doubled" bonus the critical chance is 8% (80% * 10%).  The chat card will show 5% or 10% (not 4% or 8%).
+
+**Skill/Passion Fumble Chances**
+Instead of using ".effects" in the key you can use ".fumbleMult".  This works exactly like the Critical Chance above but it's applied to the chance of a Fumble.
