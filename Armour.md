@@ -26,10 +26,13 @@ Armour is used to add armour points to hit locations on Characters (it isn't use
 
   viii. If the armour is on a character you can also select the "Equipped" status. You only get the benefit of Armour Points if this is set to "Carried" but the Encumbrance is added. Packed and Stored equipment doesn't add to Encumbrance.
 
-4. You can enter a description of the armour or add other notes on the "Description" tab
+4. Active Effects are shown on the "Effects" tab
 
-5. A GM can add additional notes on the "GM Tab" - this is only visible to GMs
+5. You can enter a description of the armour or add other notes on the "Description" tab
 
-6. Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
+6. A GM can add additional notes on the "GM Tab" - this is only visible to GMs
 
-<img width="900" height="785" alt="image" src="https://github.com/user-attachments/assets/3fe9b319-7c99-44c5-a527-25642510ffd4" />
+7. Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/963b4834-5a4c-4be1-9138-f885f62a5492" />
+
