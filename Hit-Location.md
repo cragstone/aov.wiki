@@ -27,11 +27,12 @@ Hit Locations are used on characters and NPCs - you don't have them on Ships or 
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/4087411f-d83c-4d3c-8502-1084ffafdfa6" />
 
+4. You can add and view Active Effects on the Effects tab
 
-4. You can enter a description of the Hit Location or add other notes on the "Description" tab
+5. You can enter a description of the Hit Location or add other notes on the "Description" tab
 
-5. A GM can add additional notes on the "GM Tab" - this is only visible to GMs
+6. A GM can add additional notes on the "GM Tab" - this is only visible to GMs
 
-6. Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
+7. Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/e1defa30-c550-4d47-b812-dc802f9ab48f" />
