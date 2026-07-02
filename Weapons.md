@@ -38,11 +38,14 @@ Weapons have a lot of information on them - and are available on NPCs and Charac
 
     xiv. If the weapon is on a character you can also select the "Equipped" status. If this is set to "Carried" the Encumbrance is added. Packed and Stored weapons doesn't add to Encumbrance.
 
-4. You can enter a description of the weapon or add other notes on the "Description" tab
+4. You can view and edit Active Effects on the 'Effects' tab
 
-5. A GM can add additional notes on the "GM Tab" - this is only visible to GMs
+5. You can enter a description of the weapon or add other notes on the "Description" tab
 
-6. Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
+6. A GM can add additional notes on the "GM Tab" - this is only visible to GMs
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/62fd8744-9884-49f7-991e-b1592d0734d3" />
+7. Don't forget to add a [Chaosium ID](https://github.com/cragstone/aov/wiki/Chaosium-IDs)
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/3d5cecc4-5af4-4e07-af1f-908726dd78e7" />
+
 
