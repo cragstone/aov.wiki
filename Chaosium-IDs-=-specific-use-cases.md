@@ -18,3 +18,9 @@ Most of the time you are free to name them what you want but there are some case
 * [Nicknames Table](https://github.com/Genii-Locorum/aov/wiki/Nicknames-Table) = 'rt..nicknames'
 * [Scandal Table](https://github.com/Genii-Locorum/aov/wiki/Scandal-Table) = 'rt.scandal'
 * [Personality Type Table](https://github.com/Genii-Locorum/aov/wiki/Personality-Type-Table) = 'rt..spirit-animal'
+
+In most cases you don't need to type the CID id in, you can select it from a pre-defined list in the drop down menu in the CID Editor
+
+<img width="901" height="677" alt="image" src="https://github.com/user-attachments/assets/200879df-53b9-43ea-84b4-9724c0ccd334" />
+
+  
