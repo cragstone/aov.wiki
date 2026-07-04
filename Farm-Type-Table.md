@@ -1,6 +1,6 @@
 This is part of the Character Creation Phase
 
-The CID used should be **rt..farm-activity**
+The CID used should be **rt..farm-activity**, or "Farm Activity" from the drop down list on the [CID Editor](https://github.com/cragstone/aov/wiki/Chaosium-IDs-=-specific-use-cases)
 
 Add pre-defined [Farms](https://github.com/cragstone/aov/wiki/Farms) actors to the roll table
 
