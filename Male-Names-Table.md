@@ -1,7 +1,6 @@
 This is part of the Character Creation Phase
 
-The CID used should be **rt..male-names** or use the predefined CID as discussed here [Finding the CID
-](https://github.com/cragstone/aov/wiki/Chaosium-IDs#finding-the-cid)
+The CID used should be **rt..male-names**, or "Male Names" from the drop down list on the [CID Editor](https://github.com/cragstone/aov/wiki/Chaosium-IDs-=-specific-use-cases)
 
 <img width="453" height="336" alt="image" src="https://github.com/user-attachments/assets/85b86e0c-a04e-4670-84fa-d61d9380c732" />
 
