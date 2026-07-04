@@ -1,6 +1,6 @@
 This is part of the Character Creation Phase
 
-The CID used should be **rt..female-names**
+The CID used should be **rt..female-names**, or "Female Names" from the drop down list on the [CID Editor](https://github.com/cragstone/aov/wiki/Chaosium-IDs-=-specific-use-cases)
 
 The title of each text item in the table should be the name and the description hold the meaning (e.g. Æsa, Goddess)
 
