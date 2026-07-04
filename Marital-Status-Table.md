@@ -1,6 +1,6 @@
 This is part of the Character Creation Phase
 
-The CID used should be **rt..marital-status**
+The CID used should be **rt..marital-status**, or "Marital Status" from the drop down list on the [CID Editor](https://github.com/cragstone/aov/wiki/Chaosium-IDs-=-specific-use-cases)
 
 Add the title of the result to the table (e.g. Married, one child) and then in the description enter:
 
