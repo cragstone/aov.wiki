@@ -1,6 +1,6 @@
 This is part of the Character Creation Phase
 
-The CID used should be **rt..spirit-animal**
+The CID used should be **rt..spirit-animal**, or "Spirit Animal" from the drop down list on the [CID Editor](https://github.com/cragstone/aov/wiki/Chaosium-IDs-=-specific-use-cases)
 
 Add the title of the result to the table (e.g. Mighty or Steadfast). This needs to be in English and be from this list:
 
