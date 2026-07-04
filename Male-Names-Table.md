@@ -1,6 +1,8 @@
 This is part of the Character Creation Phase
 
-The CID used should be **rt..male-names**
+The CID used should be **rt..male-names** or use the predefined CID as discussed here [Finding the CID
+](https://github.com/cragstone/aov/wiki/Chaosium-IDs#finding-the-cid)
+
 
 The title of each text item in the table should be the name and the description hold the meaning (e.g. Atli, Tough)
 
