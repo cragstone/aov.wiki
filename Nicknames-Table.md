@@ -1,7 +1,6 @@
 This is part of the Character Creation Phase
 
-Set the predefined CID as discussed in [Finding CIDS](https://github.com/cragstone/aov/wiki/Chaosium-IDs#finding-the-cid)
-<img width="908" height="707" alt="image" src="https://github.com/user-attachments/assets/7fbe6764-c4a2-4fde-bb9f-dadf03a734d2" />
+The CID used should be **rt..nicknames**, or use "Nicknames" from the drop down list on the [CID Editor](https://github.com/cragstone/aov/wiki/Chaosium-IDs-=-specific-use-cases)
 
 
 The title of each text item in the table should be the nickname (e.g. The Proud or The Vile)
